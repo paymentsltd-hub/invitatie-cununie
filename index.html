@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitație Cununie Civilă - Codruța & Nicolae</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'script': ['"Great Vibes"', 'cursive'],
+                        'serif': ['"Cormorant Garamond"', 'serif'],
+                        'sans': ['"Montserrat"', 'sans-serif'],
+                    },
+                    colors: {
+                        'wedding-gold': '#B89B5E',
+                        'wedding-dark': '#2C3E2D',
+                        'wedding-bg': '#F9F8F6',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fly-right': 'flyRight 15s linear infinite',
+                        'fly-left': 'flyLeft 18s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        flyRight: {
+                            '0%': { left: '-10%', top: '10%', opacity: '0' },
+                            '10%': { opacity: '0.4' },
+                            '90%': { opacity: '0.4' },
+                            '100%': { left: '110%', top: '5%', opacity: '0' },
+                        },
+                        flyLeft: {
+                            '0%': { right: '-10%', top: '20%', opacity: '0' },
+                            '10%': { opacity: '0.3' },
+                            '90%': { opacity: '0.3' },
+                            '100%': { right: '110%', top: '15%', opacity: '0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.97);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(184, 155, 94, 0.2);
+        }
+        .floral-bg {
+            background-image: url('https://www.transparenttextures.com/patterns/cream-pixels.png');
+        }
+    </style>
+</head>
+<body class="bg-[#F4F1EA] min-h-screen flex items-center justify-center p-4 relative overflow-hidden floral-bg">
+
+    <div class="absolute w-full h-full pointer-events-none">
+        <img src="https://cdn-icons-png.flaticon.com/512/2913/2913501.png" class="absolute w-12 opacity-20 animate-fly-right" alt="dove">
+        <img src="https://cdn-icons-png.flaticon.com/512/2913/2913501.png" class="absolute w-8 opacity-15 animate-fly-left" style="animation-delay: 5s;" alt="dove">
+    </div>
+
+    <div class="max-w-md w-full glass-card rounded-t-[120px] rounded-b-3xl shadow-[0_20px_50px_rgba(0,0,0,0.1)] overflow-hidden relative text-center p-8 sm:p-10 animate-float">
+        
+        <div class="flex justify-center mb-4 opacity-60">
+            <img src="https://cdn-icons-png.flaticon.com/512/3232/3232753.png" class="w-16" alt="flowers">
+        </div>
+
+        <p class="font-sans uppercase tracking-[0.3em] text-[10px] font-bold text-wedding-gold mb-6">
+            Cununia Civilă
+        </p>
+
+        <h1 class="font-script text-6xl text-wedding-dark mb-2">Codruța</h1>
+        <p class="font-serif italic text-3xl text-wedding-gold mb-2">&</p>
+        <h1 class="font-script text-6xl text-wedding-dark mb-8">Nicolae</h1>
+
+        <div class="font-serif text-lg text-gray-700 mb-10 leading-relaxed italic">
+            <p>"Din două inimi, o singură bătaie. Din două vieți, un singur drum."</p>
+            <p class="mt-4 not-italic font-medium">Vă invităm cu drag să ne fiți alături!</p>
+        </div>
+
+        <div class="space-y-6 mb-10 border-y border-stone-100 py-8">
+            <div class="flex flex-col items-center">
+                <i data-lucide="calendar" class="w-5 h-5 text-wedding-gold mb-1"></i>
+                <p class="font-sans font-semibold uppercase tracking-widest text-wedding-dark text-sm">10 Iulie 2026</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <i data-lucide="clock" class="w-5 h-5 text-wedding-gold mb-1"></i>
+                <p class="font-sans font-semibold uppercase tracking-widest text-wedding-dark text-sm">Ora 20:00</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <i data-lucide="map-pin" class="w-5 h-5 text-wedding-gold mb-1"></i>
+                <p class="font-sans font-semibold uppercase tracking-widest text-wedding-dark text-sm">UNIC BALLROOM</p>
+                <p class="font-serif italic text-gray-500 text-sm">Poșta Câlnău, Buzău</p>
+            </div>
+        </div>
+
+        <div class="bg-wedding-dark text-white rounded-2xl p-6 mb-8 relative overflow-hidden">
+             <div class="absolute -right-4 -bottom-4 opacity-20 w-12">
+                <img src="https://cdn-icons-png.flaticon.com/512/3232/3232753.png" class="invert" alt="flower">
+            </div>
+            <p class="font-sans text-[10px] uppercase tracking-widest text-wedding-gold mb-2">Confirmare până la</p>
+            <p class="font-serif text-2xl font-bold">25 Iunie 2026</p>
+        </div>
+
+        <div class="flex flex-col gap-4">
+            <a href="https://wa.me/40738125502?text=Bună!%20Confirmăm%20cu%20mare%20drag%20prezența%20la%20cununia%20voastră!%20🥂" 
+               target="_blank"
+               class="flex items-center justify-center gap-3 bg-wedding-gold text-white font-sans font-bold uppercase text-xs tracking-[0.2em] py-5 rounded-full shadow-lg hover:bg-[#A68A4D] transition-all active:scale-95">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                Confirmă pe WhatsApp
+            </a>
+
+            <a href="https://www.google.com/maps/search/Unic+Ballroom+Posta+Calnau" 
+               target="_blank"
+               class="flex items-center justify-center gap-3 bg-white border-2 border-wedding-dark text-wedding-dark font-sans font-bold uppercase text-xs tracking-[0.2em] py-5 rounded-full shadow-md hover:bg-gray-50 transition-all active:scale-95">
+                <i data-lucide="navigation" class="w-5 h-5 text-wedding-dark"></i>
+                Locație Google Maps
+            </a>
+        </div>
+
+        <div class="mt-10 flex justify-center opacity-40">
+            <img src="https://cdn-icons-png.flaticon.com/512/3232/3232753.png" class="w-12 rotate-180" alt="flowers">
+        </div>
+        
+        <p class="mt-6 font-serif italic text-gray-400 text-sm">Codruța & Nicolae</p>
+
+    </div>
+
+    <script>
+        // Activează iconițele
+        lucide.createIcons();
+    </script>
+</body>
+</html>
